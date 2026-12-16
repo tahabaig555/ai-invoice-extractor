@@ -34,5 +34,3 @@ Use the installation instructions and scripts in the existing source project's R
 ## Engineering focus
 
 The project demonstrates AI API integration, asynchronous document processing, data validation, state management and maintaining an existing full-stack architecture. The documented extension includes offline regression checks for core logic and mocked extraction; these do not establish live AI extraction accuracy.
-
-## Scope
