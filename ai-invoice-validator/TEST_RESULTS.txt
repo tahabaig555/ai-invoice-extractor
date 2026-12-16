@@ -1,0 +1,537 @@
+
+> ai-invoice-validator@2.1.0 test
+> node --test tests/*.test.cjs
+
+TAP version 13
+# Subtest: missing upload returns 400
+ok 1 - missing upload returns 400
+  ---
+  duration_ms: 1.029747
+  type: 'test'
+  ...
+# Subtest: PDF success and cleanup
+ok 2 - PDF success and cleanup
+  ---
+  duration_ms: 6.805799
+  type: 'test'
+  ...
+# Subtest: missing key returns clear error and cleanup
+ok 3 - missing key returns clear error and cleanup
+  ---
+  duration_ms: 1.401529
+  type: 'test'
+  ...
+# Subtest: invalid PDF contents rejected
+ok 4 - invalid PDF contents rejected
+  ---
+  duration_ms: 2.179124
+  type: 'test'
+  ...
+# Subtest: scanned PDF falls back to inline PDF input
+ok 5 - scanned PDF falls back to inline PDF input
+  ---
+  duration_ms: 1.186163
+  type: 'test'
+  ...
+# Subtest: invalid AI JSON rejected and temporary PDF removed
+ok 6 - invalid AI JSON rejected and temporary PDF removed
+  ---
+  duration_ms: 1.83254
+  type: 'test'
+  ...
+# Subtest: image success and cleanup
+ok 7 - image success and cleanup
+  ---
+  duration_ms: 1.671116
+  type: 'test'
+  ...
+# Subtest: invalid image header rejected
+ok 8 - invalid image header rejected
+  ---
+  duration_ms: 1.260425
+  type: 'test'
+  ...
+# Invoice extraction failed 429
+# Subtest: AI failure returns status and removes upload
+ok 9 - AI failure returns status and removes upload
+  ---
+  duration_ms: 2.358546
+  type: 'test'
+  ...
+# Subtest: plain and fenced JSON are accepted
+ok 10 - plain and fenced JSON are accepted
+  ---
+  duration_ms: 3.208872
+  type: 'test'
+  ...
+# Subtest: malformed, empty, or missing response fields are rejected
+ok 11 - malformed, empty, or missing response fields are rejected
+  ---
+  duration_ms: 0.430511
+  type: 'test'
+  ...
+# Subtest: numeric parsing preserves zero and identifies missing values
+ok 12 - numeric parsing preserves zero and identifies missing values
+  ---
+  duration_ms: 0.651425
+  type: 'test'
+  ...
+# Subtest: date validation handles ISO and day/month/year
+ok 13 - date validation handles ISO and day/month/year
+  ---
+  duration_ms: 1.093583
+  type: 'test'
+  ...
+# Subtest: AI normalization creates correct foreign keys and no false optional-field errors
+ok 14 - AI normalization creates correct foreign keys and no false optional-field errors
+  ---
+  duration_ms: 48.821503
+  type: 'test'
+  ...
+# Subtest: invalid fields and broken foreign keys are reported
+ok 15 - invalid fields and broken foreign keys are reported
+  ---
+  duration_ms: 0.916005
+  type: 'test'
+  ...
+# Subtest: Excel row calculation derives unit price and percentage tax from line amounts
+ok 16 - Excel row calculation derives unit price and percentage tax from line amounts
+  ---
+  duration_ms: 1.430553
+  type: 'test'
+  ...
+# Subtest: repeat customers share IDs, repeat products keep independent line items
+ok 17 - repeat customers share IDs, repeat products keep independent line items
+  ---
+  duration_ms: 0.701661
+  type: 'test'
+  ...
+# Subtest: multi-file merge prevents ID collisions and retains distinct transactions
+ok 18 - multi-file merge prevents ID collisions and retains distinct transactions
+  ---
+  duration_ms: 6.661371
+  type: 'test'
+  ...
+# Subtest: zero quantity and missing dates are not silently replaced
+ok 19 - zero quantity and missing dates are not silently replaced
+  ---
+  duration_ms: 0.960782
+  type: 'test'
+  ...
+# Subtest: empty or unrelated Excel data is rejected
+ok 20 - empty or unrelated Excel data is rejected
+  ---
+  duration_ms: 0.844717
+  type: 'test'
+  ...
+# Subtest: numeric Excel dates use injected workbook date decoder
+ok 21 - numeric Excel dates use injected workbook date decoder
+  ---
+  duration_ms: 0.410832
+  type: 'test'
+  ...
+# Subtest: all source files transpile and relative imports resolve
+ok 22 - all source files transpile and relative imports resolve
+  ---
+  duration_ms: 283.118443
+  type: 'test'
+  ...
+# Subtest: audit 01: valid baseline has no warnings
+ok 23 - audit 01: valid baseline has no warnings
+  ---
+  duration_ms: 24.972736
+  type: 'test'
+  ...
+# Subtest: audit 02: conflicting VAT amount retained and flagged
+ok 24 - audit 02: conflicting VAT amount retained and flagged
+  ---
+  duration_ms: 1.62761
+  type: 'test'
+  ...
+# Subtest: audit 03: conflicting net amount retained and flagged
+ok 25 - audit 03: conflicting net amount retained and flagged
+  ---
+  duration_ms: 0.779569
+  type: 'test'
+  ...
+# Subtest: audit 04: exact duplicate rows flagged
+ok 26 - audit 04: exact duplicate rows flagged
+  ---
+  duration_ms: 1.082287
+  type: 'test'
+  ...
+# Subtest: audit 05: identical data across files flagged
+ok 27 - audit 05: identical data across files flagged
+  ---
+  duration_ms: 1.154425
+  type: 'test'
+  ...
+# Subtest: audit 06: malformed comma grouping rejected
+ok 28 - audit 06: malformed comma grouping rejected
+  ---
+  duration_ms: 0.249236
+  type: 'test'
+  ...
+# Subtest: audit 07: invalid named date rejected
+ok 29 - audit 07: invalid named date rejected
+  ---
+  duration_ms: 0.348957
+  type: 'test'
+  ...
+# Subtest: audit 08: customer aggregate mismatch flagged
+ok 30 - audit 08: customer aggregate mismatch flagged
+  ---
+  duration_ms: 0.457892
+  type: 'test'
+  ...
+# Subtest: audit 09: product quantity mismatch flagged
+ok 31 - audit 09: product quantity mismatch flagged
+  ---
+  duration_ms: 0.930437
+  type: 'test'
+  ...
+# Subtest: audit 10: currencies separately aggregated
+ok 32 - audit 10: currencies separately aggregated
+  ---
+  duration_ms: 0.983667
+  type: 'test'
+  ...
+# Subtest: audit 11: empty invoice object rejected
+ok 33 - audit 11: empty invoice object rejected
+  ---
+  duration_ms: 0.601479
+  type: 'test'
+  ...
+# Subtest: audit 12: gross discrepancy detected
+ok 34 - audit 12: gross discrepancy detected
+  ---
+  duration_ms: 0.608129
+  type: 'test'
+  ...
+# Subtest: audit 13: different valid invoice lines remain separate
+ok 35 - audit 13: different valid invoice lines remain separate
+  ---
+  duration_ms: 0.543952
+  type: 'test'
+  ...
+# Subtest: audit 14: negative invoice amount flagged
+ok 36 - audit 14: negative invoice amount flagged
+  ---
+  duration_ms: 0.326684
+  type: 'test'
+  ...
+# Subtest: strict comma and symbol formatting
+ok 37 - strict comma and symbol formatting
+  ---
+  duration_ms: 0.322327
+  type: 'test'
+  ...
+# Subtest: non-finite parsed numbers rejected
+ok 38 - non-finite parsed numbers rejected
+  ---
+  duration_ms: 0.119881
+  type: 'test'
+  ...
+# Subtest: calendar validation accepts leap dates, rejects rollovers and invalid timestamps
+ok 39 - calendar validation accepts leap dates, rejects rollovers and invalid timestamps
+  ---
+  duration_ms: 0.26473
+  type: 'test'
+  ...
+# Subtest: unknown currency withheld, not guessed from symbols
+ok 40 - unknown currency withheld, not guessed from symbols
+  ---
+  duration_ms: 1.467439
+  type: 'test'
+  ...
+# Subtest: multiple unknown currency rows never combined
+ok 41 - multiple unknown currency rows never combined
+  ---
+  duration_ms: 0.655831
+  type: 'test'
+  ...
+# Subtest: currency normalization and minor units
+ok 42 - currency normalization and minor units
+  ---
+  duration_ms: 0.259873
+  type: 'test'
+  ...
+# Subtest: currency sum is rounded and invalid values withheld
+ok 43 - currency sum is rounded and invalid values withheld
+  ---
+  duration_ms: 0.236298
+  type: 'test'
+  ...
+# Subtest: explicit malformed unit or tax rate is not replaced by derived number
+ok 44 - explicit malformed unit or tax rate is not replaced by derived number
+  ---
+  duration_ms: 1.787683
+  type: 'test'
+  ...
+# Subtest: tax rate above 100 rejected
+ok 45 - tax rate above 100 rejected
+  ---
+  duration_ms: 0.465664
+  type: 'test'
+  ...
+# Subtest: different source names included in duplicate warning
+ok 46 - different source names included in duplicate warning
+  ---
+  duration_ms: 0.89968
+  type: 'test'
+  ...
+# Subtest: similar names and different invoice references do not trigger duplicate warnings
+ok 47 - similar names and different invoice references do not trigger duplicate warnings
+  ---
+  duration_ms: 0.651244
+  type: 'test'
+  ...
+# Subtest: conflicting record IDs cannot be silently overwritten
+ok 48 - conflicting record IDs cannot be silently overwritten
+  ---
+  duration_ms: 1.059442
+  type: 'test'
+  ...
+# Subtest: AI valid source amounts retained and checked
+ok 49 - AI valid source amounts retained and checked
+  ---
+  duration_ms: 1.081355
+  type: 'test'
+  ...
+# Subtest: AI explicitly incorrect VAT amount flagged
+ok 50 - AI explicitly incorrect VAT amount flagged
+  ---
+  duration_ms: 0.459795
+  type: 'test'
+  ...
+# Subtest: AI invalid provided taxed price retained instead of recalculated
+ok 51 - AI invalid provided taxed price retained instead of recalculated
+  ---
+  duration_ms: 0.415338
+  type: 'test'
+  ...
+# Subtest: AI mixed currency customer total withheld
+ok 52 - AI mixed currency customer total withheld
+  ---
+  duration_ms: 0.603833
+  type: 'test'
+  ...
+# Subtest: AI independent currency-specific customers resolve to correct records
+ok 53 - AI independent currency-specific customers resolve to correct records
+  ---
+  duration_ms: 0.764486
+  type: 'test'
+  ...
+# Subtest: UI customer total guard refuses conflicting currency even if amount is finite
+ok 54 - UI customer total guard refuses conflicting currency even if amount is finite
+  ---
+  duration_ms: 19.185456
+  type: 'test'
+  ...
+# Subtest: AI parser rejects nonidentifying junk rows
+ok 55 - AI parser rejects nonidentifying junk rows
+  ---
+  duration_ms: 0.426665
+  type: 'test'
+  ...
+# Subtest: direct AI normalizer rejects empty invoice records
+ok 56 - direct AI normalizer rejects empty invoice records
+  ---
+  duration_ms: 0.228606
+  type: 'test'
+  ...
+# Subtest: normalized duplicate worksheet header aliases rejected
+ok 57 - normalized duplicate worksheet header aliases rejected
+  ---
+  duration_ms: 0.223528
+  type: 'test'
+  ...
+# Subtest: invoice linked to incorrect name is flagged
+ok 58 - invoice linked to incorrect name is flagged
+  ---
+  duration_ms: 0.511854
+  type: 'test'
+  ...
+# Subtest: minor-unit tolerance accepts small rounding and rejects larger difference
+ok 59 - minor-unit tolerance accepts small rounding and rejects larger difference
+  ---
+  duration_ms: 0.934743
+  type: 'test'
+  ...
+# Subtest: invalid oversized amounts flagged
+ok 60 - invalid oversized amounts flagged
+  ---
+  duration_ms: 0.42964
+  type: 'test'
+  ...
+# Subtest: 100 reproducible valid arithmetic scenarios
+ok 61 - 100 reproducible valid arithmetic scenarios
+  ---
+  duration_ms: 31.885087
+  type: 'test'
+  ...
+# Subtest: half-up currency sums do not lose half cents to binary rounding
+ok 62 - half-up currency sums do not lose half cents to binary rounding
+  ---
+  duration_ms: 0.294636
+  type: 'test'
+  ...
+# Subtest: invalid explicitly stated entity currency is not inferred away
+ok 63 - invalid explicitly stated entity currency is not inferred away
+  ---
+  duration_ms: 0.459504
+  type: 'test'
+  ...
+# Subtest: invalid linked gross blocks misleading customer total
+ok 64 - invalid linked gross blocks misleading customer total
+  ---
+  duration_ms: 0.421647
+  type: 'test'
+  ...
+# Subtest: Excel source row uses real worksheet index when available
+ok 65 - Excel source row uses real worksheet index when available
+  ---
+  duration_ms: 0.305001
+  type: 'test'
+  ...
+# Subtest: second audit: stale customer total cannot be presented as safe
+ok 66 - second audit: stale customer total cannot be presented as safe
+  ---
+  duration_ms: 19.232157
+  type: 'test'
+  ...
+# Subtest: second audit: negative customer total cannot be presented as safe
+ok 67 - second audit: negative customer total cannot be presented as safe
+  ---
+  duration_ms: 0.825327
+  type: 'test'
+  ...
+# Subtest: second audit: money cannot have percent suffix
+ok 68 - second audit: money cannot have percent suffix
+  ---
+  duration_ms: 4.843093
+  type: 'test'
+  ...
+# Subtest: second audit: conflicting explicit currency symbol rejected
+ok 69 - second audit: conflicting explicit currency symbol rejected
+  ---
+  duration_ms: 0.551364
+  type: 'test'
+  ...
+# Subtest: second audit: quantity cannot have currency symbol
+ok 70 - second audit: quantity cannot have currency symbol
+  ---
+  duration_ms: 0.722983
+  type: 'test'
+  ...
+# Subtest: second audit: tax percentage cannot have currency symbol
+ok 71 - second audit: tax percentage cannot have currency symbol
+  ---
+  duration_ms: 0.46334
+  type: 'test'
+  ...
+# Subtest: second audit: AI monetary field cannot be a percent
+ok 72 - second audit: AI monetary field cannot be a percent
+  ---
+  duration_ms: 1.041385
+  type: 'test'
+  ...
+# Subtest: second audit: conflicting aliases cannot silently select a value
+ok 73 - second audit: conflicting aliases cannot silently select a value
+  ---
+  duration_ms: 0.396079
+  type: 'test'
+  ...
+# Subtest: second audit: duplicate normalized headers on later row rejected
+ok 74 - second audit: duplicate normalized headers on later row rejected
+  ---
+  duration_ms: 0.497542
+  type: 'test'
+  ...
+# Subtest: second audit: invalid decoded date retained as missing
+ok 75 - second audit: invalid decoded date retained as missing
+  ---
+  duration_ms: 0.874852
+  type: 'test'
+  ...
+# Subtest: second audit: Date instance outside supported years rejected
+ok 76 - second audit: Date instance outside supported years rejected
+  ---
+  duration_ms: 0.149956
+  type: 'test'
+  ...
+# Subtest: second audit: response with error envelope must not pass
+ok 77 - second audit: response with error envelope must not pass
+  ---
+  duration_ms: 0.439194
+  type: 'test'
+  ...
+# Subtest: second audit: repeated record with reordered fields remains idempotent
+ok 78 - second audit: repeated record with reordered fields remains idempotent
+  ---
+  duration_ms: 0.769914
+  type: 'test'
+  ...
+# Subtest: second audit: NaN and null cannot be silently deduplicated
+ok 79 - second audit: NaN and null cannot be silently deduplicated
+  ---
+  duration_ms: 0.489941
+  type: 'test'
+  ...
+# Subtest: compatible currency symbol and tax rate percentage still accepted
+ok 80 - compatible currency symbol and tax rate percentage still accepted
+  ---
+  duration_ms: 0.958299
+  type: 'test'
+  ...
+# Subtest: explicit EUR amounts with euro symbol accepted
+ok 81 - explicit EUR amounts with euro symbol accepted
+  ---
+  duration_ms: 0.587077
+  type: 'test'
+  ...
+# Subtest: matching aliases allowed without losing invoice identifier
+ok 82 - matching aliases allowed without losing invoice identifier
+  ---
+  duration_ms: 0.231581
+  type: 'test'
+  ...
+# Subtest: matching Date aliases accepted, different ones rejected
+ok 83 - matching Date aliases accepted, different ones rejected
+  ---
+  duration_ms: 0.723479
+  type: 'test'
+  ...
+# Subtest: safe total returned for correctly linked customer
+ok 84 - safe total returned for correctly linked customer
+  ---
+  duration_ms: 0.574469
+  type: 'test'
+  ...
+# Subtest: repeated NaN record remains idempotent
+ok 85 - repeated NaN record remains idempotent
+  ---
+  duration_ms: 0.561589
+  type: 'test'
+  ...
+# Subtest: error field with non-string payload rejected
+ok 86 - error field with non-string payload rejected
+  ---
+  duration_ms: 0.365813
+  type: 'test'
+  ...
+# Subtest: currency prefixes without a known currency never imply denomination
+ok 87 - currency prefixes without a known currency never imply denomination
+  ---
+  duration_ms: 0.469901
+  type: 'test'
+  ...
+1..87
+# tests 87
+# suites 0
+# pass 87
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 989.833401

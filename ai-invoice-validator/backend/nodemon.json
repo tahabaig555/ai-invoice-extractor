@@ -1,0 +1,11 @@
+{
+  "watch": [
+    "src"
+  ],
+  "ext": "ts",
+  "ignore": [
+    "public",
+    "uploads"
+  ],
+  "exec": "ts-node ./src/index.ts"
+}
